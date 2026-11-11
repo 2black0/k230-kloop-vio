@@ -1,0 +1,10 @@
+# Inputs are distributed separately (4.9 GB), see README
+data/
+# Outputs of scripts/build.sh and the run scripts
+build/
+results/
+__pycache__/
+# Paper values, local only
+reference/
+# make_kmodel.py caches and outputs
+models/work/
